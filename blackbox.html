@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Your Name">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Yourname's Projectname</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+    <body> <!--Everything to be displayed in the browser window.-->
+
+        <!-- all of the code you have written so far gets pasted in here -->
+
+    </body>
+</html>
+
+
+
+
+
+
+<h1> Mystery Black Box Investigation</h1>
+<h2> Intro</h2>
+<p1> The mystery black box at ESUMS in Mr.Sinusas's class (Room 409) a well black box, but there's catch, where whenever you pour water into the funnel on top of the black box there's a dispenser that lets out a random amount of water even when you pour very little water the results vary. And even sometimes, the black box lets out no water at all. In this investigation we take a dive into how the black box may actually work. </p1>
+<h2>Claim</h2>
+<p2>We as a team, believe that the mystery black box has many funnels and greedy cups, which is the reason why the data is so randomized</p2>
+<h2>Materials</h2>
+<p2>The following materials required consist of:</p2>
+<h2> Evidence</h2>
+<p1> The data from the mystery black box below shows how randomized the output is. And even below it there's our version of the mystery black box's data, its data is also randomized but the box did leak a lot, obviously that's a problem of its own but the output was still random so we most likely must've gotten it right or we might've just found a different way to randomize the data.</p1>
+<!DOCTYPE html>
+<html>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+<body>
+
+<h2>Data From The Mystery Black Box</h2>
+
+<table style="width:100%">
+  <tr>
+    <th>Trial #</th>
+    <th>Water Input (mL)</th>
+    <th>Water Output (mL)</th>
+  </tr>
+ <tr>
+<td> Trial 1</td>
+<td> 1000mL</td>
+<td> 0mL</td>
+</tr>
+ <tr>
+<td> Trial 2</td>
+<td> 1000mL</td>
+<td> 790mL</td>
+</tr>
+ <tr>
+<td> Trial 3</td>
+<td> 1000mL</td>
+<td> 840mL</td>
+</tr>
+ <tr>
+<td> Trial 4</td>
+<td> 1000mL</td>
+<td> 910mL</td>
+</tr>
+ <tr>
+<td> Trial 5</td>
+<td> 1000mL</td>
+<td> 1540mL</td>
+</tr>
+</table>
+<!DOCTYPE html>
+<html>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+<body>
+
+<h2>Data From Our Version Of The Mystery Black Box</h2>
+
+<table style="width:100%">
+  <tr>
+    <th>Trial #</th>
+    <th>Water Input (mL)</th>
+    <th>Water Output (mL)</th>
+  </tr>
+ <tr>
+<td> Trial 1</td>
+<td> 100mL</td>
+<td> 20mL</td>
+</tr>
+ <tr>
+<td> Trial 2</td>
+<td> 100mL</td>
+<td> 30mL</td>
+</tr>
+ <tr>
+<td> Trial 3</td>
+<td> 100mL</td>
+<td> 200mL</td>
+</tr>
+ <tr>
+<td> Trial 4</td>
+<td> 100mL</td>
+<td> 40mL</td>
+</tr>
+ <tr>
+<td> Trial 5</td>
+<td> 100mL</td>
+<td> 200mL</td>
+</tr>
+</table>
+
+<body>
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+<body>
+
+<body>
+<!--
+<video controls autoplay muted loop playsinline>
+    <source src="media/animation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+-->
+<img src="media/diagram.gif" alt="Animated diagram of what happens inside my black box">
+<body>
+
+<p2>So here is a gif of what I drew in photoshop with the brush tool, its a rough drawing of what the black box model should look like, or what it should somewhat look like.And I animated my drawing by adding what I want to add in each frame, then I kept them in sequential order so it shows how the water should move in the black box model that we made in real life.</p2>
+ 
+
